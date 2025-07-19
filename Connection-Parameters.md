@@ -1,4 +1,4 @@
-# Supported Parameters
+## Supported Parameters
 
 ```php
 return [
